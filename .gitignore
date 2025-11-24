@@ -1,0 +1,50 @@
+# 忽略所有以.class结尾的文件
+*.class
+
+# 忽略所有以.log结尾的文件
+*.log
+
+# 忽略打包文件
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# 忽略所有IntelliJ IDEA项目文件
+*.iml
+.idea/
+out/
+
+# 忽略所有Eclipse构建相关文件
+.settings/
+.project
+.classpath
+bin/
+
+
+# 忽略所有以logs结尾的目录
+logs/
+
+# 忽略所有以temp结尾的目录
+temp/
+
+# 忽略所有以target结尾的目录（Maven构建输出目录）
+target/
+
+# 忽略所有以build结尾的目录（Gradle构建输出目录）
+build/
+
+# 忽略所有以.gradle结尾的目录（Gradle配置目录）
+.gradle/
+
+# 忽略所有以.vscode结尾的目录（Visual Studio Code配置目录）
+.vscode/
+
+# 忽略所有以node_modules结尾的目录（Node.js模块目录）
+node_modules/
+
+# 忽略所有以dist结尾的目录（前端构建输出目录）
+dist/
